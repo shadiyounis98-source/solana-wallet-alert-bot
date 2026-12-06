@@ -2394,7 +2394,17 @@
     "2wGPW4rUGDpReMbCJKrY9ubJEdWv5NkGrxhEYDEANGHTra6CfEuRGfJE2K3zV426EGURUyeTbQsZX5rkopQXgzDw",
     "jcKu8szGJ2qg4orUR17aTGriuDy9m1XAfQG98PvLDoMBy8EhtD9yMu8G1hKGaT9UNzEvNH4CoyJMp5kDdg3hemb",
     "EKvLva4RXSLfCxqkNznW2qgnusXETmZmEWJ2ECkNphTArrtXGUKyTUBfYfmwJ1eeM6aTdoNRugbk2uTMsTZiR39",
-    "5CPQDc7Quei2xc1qekmmyDtW5b3MS4W6v39tzNuDzAzPmJHBocyhnfHHPErsLk5bB6yHhA6tsC6pkft2Xqtgc63M"
+    "5CPQDc7Quei2xc1qekmmyDtW5b3MS4W6v39tzNuDzAzPmJHBocyhnfHHPErsLk5bB6yHhA6tsC6pkft2Xqtgc63M",
+    "bBiQGAHLqGZc1DRworyYGFYdt2Fh3tscai3wnSypAR5cjLpiBn81v9C2N3n8XD1uK7mVLezyRJrKT59DQvoU3pe",
+    "4wBtW2umkdQE1H1TwPHpx3JwDmaHmsKu2T2j9rp2mpJQqxjeuYzMnapbLE6doKBiZ26J3mMEZ8hoGgVr8dbsdH6n",
+    "5NHzojFSxs6fcujVE4hP1N31aPFxq9wTLiZ1tMajVd8zEbfMyPVrDJBJVVJwEzdqbW2NzUgW7KMSY9jGbw1PoVPA",
+    "2iTLC8MDqXFPayJD6NtQCwJDUt53d9zyYTbYse6uWHurnqYueFHDgi4aBRFVQkrV7BTf9gy3GoW6Yiz2znhMZGz3",
+    "Aoh2UCKKDTzfXQd4RKc45sBs2VeiqEmoN7zmSxshL8zbp4LU66K4dtwNEV9hZ1C4qJpn2s1KeBMyDFKBBW6XZXP",
+    "5v3ruDZLq3ecRNNSctnU6gvU2LkoHDJDPbqF9XKcVzqb8iELjfSqpyckLFJcidZFaGNsCWWBq6NQmdtAYgrCwtSm",
+    "5PZytDukuUzdtsga5iuik4rvsEnqh1ht2aGKnbnjunZNYkZUBa4uhhSSpqKy9pyXcQUA4xDNkyRQChXsxiND6tRB",
+    "tAZCQUrURqw1CwwcjdMdQbHKYawCTdS665wYPzJ4jAtHFGb8hvq9PPd1cbR5b7gtXSjQQBSQakrLVhEoNkbfycC",
+    "4Km1TbzyfzzjhzkW9RCTavVZoWvHd3LfYwHhMhhH28ij1Yvk67p5WuGwjNzPU1GnYYTre9mghiU6kQ2tRBUY86ko",
+    "3viX9CbEM4gMZGDkkEtM2EErVjfTbHmbDuN7hUimVEib3MXssFEcSVjMBBMPJa36akkKMjRQCAxwkyWaESZYQtVy"
   ],
   "candidates": {
     "GUbqYbmZu2CYbha4uVF2merfX2LQYimwegeWmAQpump": {
@@ -6167,7 +6177,7 @@
     "vLGjx5uB3Ahqzaaeia1UC9SHCYs84ADd53AYdgepump:PASS": 1793282391
   },
   "created_at": 1790957541,
-  "last_run_ts": 1796505996,
-  "last_cycle_new_signatures": 0,
-  "last_cycle_ts": 1796505996
+  "last_run_ts": 1796524471,
+  "last_cycle_new_signatures": 11,
+  "last_cycle_ts": 1796524471
 }
