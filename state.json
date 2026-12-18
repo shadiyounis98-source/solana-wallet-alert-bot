@@ -2405,7 +2405,9 @@
     "tAZCQUrURqw1CwwcjdMdQbHKYawCTdS665wYPzJ4jAtHFGb8hvq9PPd1cbR5b7gtXSjQQBSQakrLVhEoNkbfycC",
     "4Km1TbzyfzzjhzkW9RCTavVZoWvHd3LfYwHhMhhH28ij1Yvk67p5WuGwjNzPU1GnYYTre9mghiU6kQ2tRBUY86ko",
     "3viX9CbEM4gMZGDkkEtM2EErVjfTbHmbDuN7hUimVEib3MXssFEcSVjMBBMPJa36akkKMjRQCAxwkyWaESZYQtVy",
-    "3kk1dWPZXsESetECQ5Zazkdyy1ZPbz4HXtH4ypDMYhp66GW29fEvokeihMTz8HhJHifKAHJ2ctrxrxHeCYngotyd"
+    "3kk1dWPZXsESetECQ5Zazkdyy1ZPbz4HXtH4ypDMYhp66GW29fEvokeihMTz8HhJHifKAHJ2ctrxrxHeCYngotyd",
+    "5N8Vbnt4QLaha73LZKtavWJttk9qcs7WwRByFALee2Sv2Tz6tR4fzcgDpJbuMoWkX9EujnWX144ZeMkYSX8ZAcnY",
+    "66b7PCrRuaz39tZtv1bpWwMezjwYmcugZwjJ8UYjWRg87bAwLeetmjsiewxZgXMGwZNExkvtqYDfAUYzwwByVTG"
   ],
   "candidates": {
     "GUbqYbmZu2CYbha4uVF2merfX2LQYimwegeWmAQpump": {
@@ -6037,6 +6039,26 @@
       "created_at": 1793275920,
       "last_rating": "NO ENTRY",
       "last_score": 90
+    },
+    "gFndAc9DXwsSs5QvgB8zX9Y3PANRFR6qQKzLBcgpump": {
+      "mint": "gFndAc9DXwsSs5QvgB8zX9Y3PANRFR6qQKzLBcgpump",
+      "first_buy_time": 1797618903,
+      "last_event_time": 1797619546,
+      "buy_count": 2,
+      "sell_count": 0,
+      "total_buy_usd": 5.05630439452844,
+      "total_tokens_bought": 129234.204302,
+      "largest_buy_usd": 4.474136255727017,
+      "sold_tokens": 0.0,
+      "sold_usd": 0.0,
+      "buy_sigs": [
+        "5N8Vbnt4QLaha73LZKtavWJttk9qcs7WwRByFALee2Sv2Tz6tR4fzcgDpJbuMoWkX9EujnWX144ZeMkYSX8ZAcnY",
+        "66b7PCrRuaz39tZtv1bpWwMezjwYmcugZwjJ8UYjWRg87bAwLeetmjsiewxZgXMGwZNExkvtqYDfAUYzwwByVTG"
+      ],
+      "sell_sigs": [],
+      "created_at": 1797630348,
+      "last_rating": "NO ENTRY",
+      "last_score": -15
     }
   },
   "alerts_sent": {
@@ -6178,7 +6200,7 @@
     "vLGjx5uB3Ahqzaaeia1UC9SHCYs84ADd53AYdgepump:PASS": 1793282391
   },
   "created_at": 1790957541,
-  "last_run_ts": 1797616730,
-  "last_cycle_new_signatures": 0,
-  "last_cycle_ts": 1797616730
+  "last_run_ts": 1797630349,
+  "last_cycle_new_signatures": 2,
+  "last_cycle_ts": 1797630349
 }
