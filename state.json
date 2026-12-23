@@ -6047,48 +6047,6 @@
       "last_rating": "NO ENTRY",
       "last_score": 90
     },
-    "H6AysrxLPTaQMGqjQ65nwvDVeE1YcdsEEa4e3vZernBW": {
-      "mint": "H6AysrxLPTaQMGqjQ65nwvDVeE1YcdsEEa4e3vZernBW",
-      "first_buy_time": 1797949957,
-      "last_event_time": 1797957112,
-      "buy_count": 1,
-      "sell_count": 1,
-      "total_buy_usd": 0.544867727858727,
-      "total_tokens_bought": 126615.81681,
-      "largest_buy_usd": 0.544867727858727,
-      "sold_tokens": 126615.81681,
-      "sold_usd": 0.2013863499068429,
-      "buy_sigs": [
-        "58udoxtB4UpzrXvFPwJXqKCu6bm7WoL85HD9oT1fWn9DeATse8Se1YkfrwNDG2E5H1njd4C69azFFXMGZ2ZGfNcB"
-      ],
-      "sell_sigs": [
-        "4y6MFU5fwvhmC97ufXxPZQL3Jwg5NXa7yWmR4E3G6niFoPcDA6jDZzPDKsP9k8cyfVGgX3QEX1pEMNDdWPR73Uv"
-      ],
-      "created_at": 1797954311,
-      "last_rating": "NO ENTRY",
-      "last_score": -25
-    },
-    "9x7cXbdnwkCR2CZRZK3fWQ4rWqFnHJHfxrjaNS1cFrAd": {
-      "mint": "9x7cXbdnwkCR2CZRZK3fWQ4rWqFnHJHfxrjaNS1cFrAd",
-      "first_buy_time": 1797950141,
-      "last_event_time": 1797957124,
-      "buy_count": 1,
-      "sell_count": 1,
-      "total_buy_usd": 0.5453902609109159,
-      "total_tokens_bought": 118206.103905,
-      "largest_buy_usd": 0.5453902609109159,
-      "sold_tokens": 118206.103905,
-      "sold_usd": 0.18764488111384897,
-      "buy_sigs": [
-        "3RzEuwThAwbA2dcZ8xna2wMCz8FuWyagkCjwXVJhCXKUTooquDDPYdexTth815KMa7ZhDpCe58d572ZqDxgawvE7"
-      ],
-      "sell_sigs": [
-        "ipuHoRU84PcjGaSAzUcQ7HdbJZvYHQYpBhKgPS7iJ4c7szzzWiSNetkRmpA95SHDLSGyRG3J4AHwqoxLmmBNf4X"
-      ],
-      "created_at": 1797954312,
-      "last_rating": "NO ENTRY",
-      "last_score": -25
-    },
     "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
       "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "first_buy_time": 1797955107,
@@ -6267,7 +6225,7 @@
     "vLGjx5uB3Ahqzaaeia1UC9SHCYs84ADd53AYdgepump:PASS": 1793282391
   },
   "created_at": 1790957541,
-  "last_run_ts": 1798010393,
+  "last_run_ts": 1798037956,
   "last_cycle_new_signatures": 0,
-  "last_cycle_ts": 1798010393
+  "last_cycle_ts": 1798037956
 }
