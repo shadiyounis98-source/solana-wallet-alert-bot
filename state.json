@@ -6047,25 +6047,6 @@
       "last_rating": "NO ENTRY",
       "last_score": 90
     },
-    "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
-      "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
-      "first_buy_time": 1797955107,
-      "last_event_time": 1797955107,
-      "buy_count": 1,
-      "sell_count": 0,
-      "total_buy_usd": 1.0395296598665833,
-      "total_tokens_bought": 0.994954,
-      "largest_buy_usd": 1.0395296598665833,
-      "sold_tokens": 0.0,
-      "sold_usd": 0.0,
-      "buy_sigs": [
-        "2NAicChTwtAvwXSJcXwvN4M1XQAa7u5Fq7vJHHyK6dH3mAwDr46kCmF85N2RgcRhzVLVz4A6PA8UJ95kRG5hAzbd"
-      ],
-      "sell_sigs": [],
-      "created_at": 1797973465,
-      "last_rating": "NO ENTRY",
-      "last_score": 35
-    },
     "1uakz2Fw4oP7Q8Dm75RvEFK4BdYXSgXJoAJaYckkH5n": {
       "mint": "1uakz2Fw4oP7Q8Dm75RvEFK4BdYXSgXJoAJaYckkH5n",
       "first_buy_time": 1797976440,
@@ -6225,7 +6206,7 @@
     "vLGjx5uB3Ahqzaaeia1UC9SHCYs84ADd53AYdgepump:PASS": 1793282391
   },
   "created_at": 1790957541,
-  "last_run_ts": 1798037956,
+  "last_run_ts": 1798057871,
   "last_cycle_new_signatures": 0,
-  "last_cycle_ts": 1798037956
+  "last_cycle_ts": 1798057871
 }
